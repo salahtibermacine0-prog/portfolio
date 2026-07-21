@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "TIBERA Story",
+    "slug": "tibera-story",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/tibera-logo.png",
+    "userInterfaceStyle": "light",
+    "scheme": "tibera-story",
+    "extra": {
+      "apiBaseUrl": "http://192.168.1.37:8010"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/tibera-logo.png",
+        "backgroundImage": "./assets/tibera-logo.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/tibera-logo.png"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+# Secrets — NEVER commit these
+.env
+.env.local
+.env.*.local
+backend/.env
+**/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Node / Expo / Flutter
+node_modules/
+.expo/
+dist/
+web-build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+ios/
+android/
+*.iml
+.idea/
+.vscode/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+*.log
+*.pem
+
+# Local junk
+expo8085.html
+*.tsbuildinfo
+.metro-health-check*
