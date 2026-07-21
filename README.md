@@ -7,6 +7,12 @@
 - Expo (React Native) mobile app
 - FastAPI backend for story generation
 - Clean architecture (no database in V1)
+- 
+## Screenshots
+
+![Home Screen](Home.jpeg)
+![Story Screen 1](Story1.jpeg)
+![Story Screen 2](Story2.jpeg)
 
 ## Tech Stack
 - **Mobile**: Expo / React Native, TypeScript
